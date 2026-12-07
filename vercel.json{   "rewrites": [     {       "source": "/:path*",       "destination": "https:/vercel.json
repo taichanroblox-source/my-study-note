@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://wild-truth-ea5c.taichan-roblox.workers.dev/$1"
+      "destination": "/api/proxy?path=$1"
     }
   ]
 }
