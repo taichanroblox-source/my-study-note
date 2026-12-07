@@ -1,9 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "https://wild-truth-ea5c.taichan-roblox.workers.dev/:path*"
+      "source": "/(.*)",
+      "destination": "https://wild-truth-ea5c.taichan-roblox.workers.dev/$1"
     }
   ]
 }
-
